@@ -1,0 +1,10 @@
+{
+  "name": "flashbots-private-relay",
+  "version": "1.0.0",
+  "description": "MEV-protected transaction relay",
+  "dependencies": {
+    "@flashbots/ethers-provider-bundle": "^6.0.0",
+    "ethers": "^6.10.0",
+    "dotenv": "^16.3.1"
+  }
+}
